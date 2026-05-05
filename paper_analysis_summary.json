@@ -1,0 +1,274 @@
+{
+  "existing_papers": [
+    {
+      "short": "Chen2024_Topography_Downscaling",
+      "title": "Exploring Topography Downscaling Methods for Hyper-Resolution Land Surface Modeling",
+      "year": 2024,
+      "journal": "JGR Atmospheres",
+      "keywords": [
+        "topography downscaling",
+        "land surface modeling",
+        "hyper-resolution",
+        "DEM",
+        "terrain"
+      ]
+    },
+    {
+      "short": "Wang2025_Diffusion_Temperature",
+      "title": "A Diffusion Framework for Temperature Fields Reconstruction With Embedded Vertical Dynamics",
+      "year": 2025,
+      "journal": "JGR Atmospheres",
+      "keywords": [
+        "diffusion model",
+        "temperature reconstruction",
+        "vertical dynamics",
+        "atmospheric fields"
+      ]
+    },
+    {
+      "short": "MODS2025",
+      "title": "MODS: Multi-Source Observations Conditional Diffusion Model for Meteorological State Downscaling",
+      "year": 2025,
+      "journal": "Under review (ICLR)",
+      "keywords": [
+        "diffusion model",
+        "multi-source observations",
+        "satellite data",
+        "ERA5",
+        "meteorological downscaling",
+        "cross-attention"
+      ]
+    },
+    {
+      "short": "SGD_Tu2025",
+      "title": "Satellite Observations Guided Diffusion Model for Accurate Meteorological States at Arbitrary Resolution",
+      "year": 2025,
+      "journal": "arXiv",
+      "keywords": [
+        "satellite-guided diffusion",
+        "arbitrary resolution",
+        "ERA5 downscaling",
+        "GridSat",
+        "data assimilation"
+      ]
+    },
+    {
+      "short": "Yi2026_Precipitation",
+      "title": "Efficient Kilometer-Scale Precipitation Downscaling",
+      "year": 2026,
+      "journal": "JGR Machine Learning and Computation",
+      "keywords": [
+        "precipitation downscaling",
+        "kilometer-scale",
+        "machine learning",
+        "efficiency"
+      ]
+    },
+    {
+      "short": "Mardani2025_CorrDiff",
+      "title": "High-resolution meteorology with climate change impacts from global climate model data using generative machine learning",
+      "year": 2025,
+      "journal": "Nature (related)",
+      "keywords": [
+        "generative machine learning",
+        "climate model downscaling",
+        "residual corrective diffusion",
+        "km-scale",
+        "climate change"
+      ]
+    },
+    {
+      "short": "Ling2024_EastAsian",
+      "title": "Diffusion model-based probabilistic downscaling for 180-year East Asian climate reconstruction",
+      "year": 2024,
+      "journal": "npj Climate and Atmospheric Science",
+      "keywords": [
+        "probabilistic downscaling",
+        "climate reconstruction",
+        "East Asian climate",
+        "diffusion model",
+        "historical reconstruction"
+      ]
+    },
+    {
+      "short": "MetaSD2024",
+      "title": "MetaSD: A unified framework for scalable downscaling of meteorological variables in diverse situations",
+      "year": 2024,
+      "journal": "Nature Communications (related)",
+      "keywords": [
+        "meta-learning",
+        "scalable downscaling",
+        "meteorological variables",
+        "neural networks",
+        "unified framework"
+      ]
+    },
+    {
+      "short": "Bassetti2024_ScaleAdaptive",
+      "title": "Fast, scale-adaptive and uncertainty-aware downscaling of Earth system model fields with generative machine learning",
+      "year": 2024,
+      "journal": "Nature Geoscience (related)",
+      "keywords": [
+        "scale-adaptive",
+        "uncertainty quantification",
+        "Earth system model",
+        "generative model",
+        "score-based diffusion"
+      ]
+    },
+    {
+      "short": "HighRes_Climate_Projections",
+      "title": "High-Resolution Climate Projections Using Diffusion-Based Downscaling of a Lightweight Climate Emulator",
+      "year": 2024,
+      "journal": "Conference/Workshop",
+      "keywords": [
+        "climate projections",
+        "diffusion-based downscaling",
+        "climate emulator",
+        "lightweight model"
+      ]
+    },
+    {
+      "short": "Kikstra2024_Mitigation",
+      "title": "Using deep learning to generate key variables in global mitigation scenarios",
+      "year": 2024,
+      "journal": "Nature Climate Change (related)",
+      "keywords": [
+        "deep learning",
+        "mitigation scenarios",
+        "IAM",
+        "climate policy",
+        "energy transition"
+      ]
+    }
+  ],
+  "themes": {
+    "core_methods": [
+      "diffusion models",
+      "score-based generative models",
+      "conditional generation",
+      "denoising diffusion probabilistic models (DDPM)"
+    ],
+    "applications": [
+      "statistical downscaling",
+      "climate downscaling",
+      "meteorological downscaling",
+      "precipitation downscaling",
+      "temperature reconstruction"
+    ],
+    "data_sources": [
+      "ERA5 reanalysis",
+      "satellite observations",
+      "climate model output",
+      "GCM/ESM output"
+    ],
+    "techniques": [
+      "super-resolution",
+      "conditional diffusion",
+      "latent diffusion",
+      "cross-attention",
+      "multi-scale",
+      "uncertainty quantification",
+      "meta-learning"
+    ],
+    "domains": [
+      "climate science",
+      "weather forecasting",
+      "numerical weather prediction",
+      "climate projections",
+      "historical reconstruction"
+    ]
+  },
+  "snowball_candidates": [
+    {
+      "title": "Denoising Diffusion Probabilistic Models",
+      "authors": "Ho et al.",
+      "year": 2020,
+      "reason": "Foundational DDPM paper"
+    },
+    {
+      "title": "High-resolution image synthesis with latent diffusion models",
+      "authors": "Rombach et al.",
+      "year": 2022,
+      "reason": "Latent diffusion - basis for many climate applications"
+    },
+    {
+      "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+      "authors": "Song et al.",
+      "year": 2021,
+      "reason": "Score-based SDE framework"
+    },
+    {
+      "title": "Residual Corrective Diffusion Modeling for Km-scale Atmospheric Downscaling",
+      "authors": "Mardani et al.",
+      "year": 2025,
+      "reason": "CorrDiff - key competitor/related work cited by many"
+    },
+    {
+      "title": "GenBCSR: Mitigating Prediction Uncertainty in Generative AI Based Downscaling",
+      "authors": "Various",
+      "year": 2024,
+      "reason": "Uncertainty in generative downscaling"
+    },
+    {
+      "title": "ClimateLearn: Benchmarking Machine Learning for Weather and Climate Modeling",
+      "authors": "Nguyen et al.",
+      "year": 2023,
+      "reason": "ML climate benchmark"
+    },
+    {
+      "title": "Pangu-Weather: A 3D High-Resolution Model for Fast and Accurate Global Weather Forecasting",
+      "authors": "Bi et al.",
+      "year": 2023,
+      "reason": "Major AI weather model"
+    },
+    {
+      "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+      "authors": "Lam et al.",
+      "year": 2023,
+      "reason": "DeepMind weather model"
+    },
+    {
+      "title": "FourCastNet: A Global Data-driven High-resolution Weather Forecasting Model",
+      "authors": "Pathak et al.",
+      "year": 2022,
+      "reason": "NVIDIA weather model"
+    },
+    {
+      "title": "Can AI be enabled to dynamical downscaling? A latent diffusion model to mimic km-scale COSMO",
+      "authors": "Tomasi et al.",
+      "year": 2024,
+      "reason": "Latent diffusion for dynamical downscaling"
+    },
+    {
+      "title": "DiffESM: Conditional Emulation of Earth System Models with Diffusion Models",
+      "authors": "Bassetti et al.",
+      "year": 2024,
+      "reason": "Diffusion for ESM emulation"
+    },
+    {
+      "title": "Climate Downscaling: A Deep-Learning Based Super-resolution Model of Precipitation Data",
+      "authors": "Vandal et al.",
+      "year": 2017,
+      "reason": "Early DL downscaling pioneer"
+    },
+    {
+      "title": "Deep learning for statistical downscaling of climate projections",
+      "authors": "Bano-Medina et al.",
+      "year": 2020,
+      "reason": "Deep learning statistical downscaling"
+    },
+    {
+      "title": "Probabilistic Emulation of a Global Climate Model with a Conditional Diffusion Model",
+      "authors": "Various",
+      "year": 2024,
+      "reason": "Probabilistic climate emulation"
+    },
+    {
+      "title": "Super-resolution of climate data with deep learning",
+      "authors": "Stengel et al.",
+      "year": 2020,
+      "reason": "SR for climate data"
+    }
+  ]
+}
